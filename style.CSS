@@ -39,6 +39,8 @@ header {
 
 footer {
     background-color: #424B39;
-    height: 100px;
+    div {
+        height: 200px;
+    }
     /*Kontakt.*/
 }
