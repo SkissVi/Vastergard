@@ -32,8 +32,209 @@ header {
     #horses {
         background-color: rgb(39, 0, 179);
     }
-    #prices {
-        background-color: rgb(160, 45, 170);
+    /*PRISSIDAN OCH TABELLEN*/
+
+#prices .prices-section {
+    padding: 18px 2% 72px;
+}
+
+/*rubriken och bokningsinfo*/
+#prices .section-topline {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+/*priskorten placerar i kolumnen*/
+#prices .price-cards {
+    max-width: 900px;
+    margin: 68px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+/*Utseendet på priskorten*/
+#prices .price-card {
+    min-height: 320px;
+    padding: 23px 24px;
+    border: 2px solid #424B39;
+    border-radius: 27px;
+    color: #424B39;
+}
+
+/*mittersta kortets färg*/
+#prices .price-card.featured {
+    background-color: #424B39;
+    color: #E9E2D5;
+}
+
+/* Texten ovanför rubrikerna */
+#prices .eyebrow {
+    margin: 0 0 5px;
+    color: #99694B;
+    font-size: 0.90rem;
+}
+
+/* Priserna i korten*/
+#prices .price {
+    margin: 8px 0 25px;
+    color: #99694B;
+    white-space: nowrap;
+}
+
+/* Priserna*/
+#prices .price strong {
+    font-family: 'Cormorant Garamond';
+    font-size: 2.2rem;
+}
+
+#prices .price span {
+    font-size: 0.75rem;
+}
+
+#prices .featured .price {
+    color: #E9E2D5;
+}
+
+#prices .featured .eyebrow {
+    color: #E9E2D5;
+}
+
+/* Rubrikerna i priskorten */
+#prices .price-card h2 {
+    margin: 0;
+    font-family: 'Cormorant Garamond';
+    font-size: 2rem;
+    line-height: 1.05;
+}
+
+/* Beskrivningarna i korten */
+#prices .boarding-prices {
+    font-size: 1rem;
+    line-height: 1.40;
+    margin-top: -14px;
+}
+
+/* Gör priserna och utvald text i dredje högra kolumnen tjock*/
+#prices .boarding-prices p:not(:has(strong)) {
+    font-weight: 700;
+}
+
+#prices .description {
+    margin: 0 0 14px;
+}
+
+#prices .extra {
+    margin: 0;
+    font-weight: 600;
+}
+
+#prices .boarding-prices p {
+    margin: 0 0 8px;
+}
+
+
+
+/* VECKOSCHEMAT */
+
+#prices .schedule-section {
+    padding: 0 2% 58px;
+    text-align: center;
+}
+
+
+/* Huvudrubriker veckoschema och upplev hästlivet */
+#prices .section-topline h1,
+#prices .schedule-section h2 {
+    margin: 0;
+    font-family: 'Cormorant Garamond';
+    font-size: 3rem;
+    color: #424B39;
+    font-weight: 600;
+    line-height: 1.1;
+    text-align: left;
+}
+
+/* Avstånd under Veckoschema */
+#prices .schedule-section h2 {
+    padding-bottom: 48px;
+}
+
+/* Tabellens yttre behållare */
+#prices .table-wrap {
+    width: min(850px, 88%);
+    margin: 0 auto;
+    overflow-x: auto;
+    border: 2px solid #424B39;
+}
+
+/* innuti tabellen*/
+#prices table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: #424B39;
+    font-size: 0.82rem;
+}
+
+/*tabellens celler*/
+#prices th,
+#prices td {
+    border: 1px solid #424B39;
+    height: 45px;
+    padding: 8px 6px;
+}
+
+/*Översta raden med veckodagar*/
+#prices thead th {
+    background-color: #99694B;
+    color: #E9E2D5;
+    font-weight: 500;
+}
+
+/*Hästarnas namn*/
+#prices thead th:first-child,
+#prices tbody th {
+    width: 12%;
+}
+
+#prices tbody th {
+    background-color: #99694B;
+    color: #E9E2D5;
+    text-align: left;
+    font-weight: 500;
+}
+
+/*Tabellens tomma celler*/
+#prices tbody td {
+    background-color: rgba(233, 226, 213, 0.55);
+}
+
+/* texten under veckoschemat */
+#prices .schedule-section .schedule-note {
+    margin: 15px 0 24px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #424B39;
+}
+
+/* Kontaktknappen under veckoschemat */
+#prices .schedule-section .contact-button {
+    display: inline-block;
+    min-width: 140px;
+    padding: 12px 25px;
+    background-color: #424B39;
+    color: #E9E2D5;
+    text-decoration: none;
+    font-size: 0.9rem;
+    text-align: center;
+    border-radius: 6px;
+}
+
+
+
 
 }
 
