@@ -19,22 +19,22 @@ header {
 }
 
 
-main {
-    index.HTML {
+
+    #index {
         background-color: rgb(188, 155, 192);
     }
-    contact.HTML {
+    #contact {
         background-color: rgb(0, 255, 98)
     }
-    about {
+    #about {
         background-color: rgb(255, 166, 0);
     }
-    horses {
+    #horses {
         background-color: rgb(39, 0, 179);
     }
-    prices {
+    #prices {
         background-color: rgb(160, 45, 170);
-    }
+
 }
 
 footer {
