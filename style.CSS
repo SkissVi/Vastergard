@@ -1,0 +1,44 @@
+body {
+    background-color: #E9E2D5;
+    font-family: 'Lora';
+}
+
+header {
+    background-color: #424B39;
+    /*Logo.*/
+    h1 {
+        font-family: 'Cormorant Garamond';
+        color: #E9E2D5;
+    }
+    /*Om Oss.*/
+    nav {
+        background-color: #E9E2D5;
+        display: flexbox;
+        border-color: #60422E; 
+    }
+}
+
+
+main {
+    index.HTML {
+        background-color: rgb(188, 155, 192);
+    }
+    contact.HTML {
+        background-color: rgb(0, 255, 98)
+    }
+    about {
+        background-color: rgb(255, 166, 0);
+    }
+    horses {
+        background-color: rgb(39, 0, 179);
+    }
+    prices {
+        background-color: rgb(160, 45, 170);
+    }
+}
+
+footer {
+    background-color: #424B39;
+    /*Sociala medier.*/
+    /*Kontakt.*/
+}
