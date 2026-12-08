@@ -136,6 +136,30 @@ header {
             color: #424B39;
         }
     }
+
+/*Kod för Om islandshästen sidan"*/
+#info {
+    display: flex;
+    flex-direction: column;
+}
+
+#info h2 {
+    color: #424b39;
+    font-size: 40px;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+#info .text {
+    font-size: 16px;
+    line-height: normal;
+    max-width: 100ch;
+    color: #e9e2d5;
+    background-color: #60422E;
+    padding: 10px;
+    border-radius: 20px 20px 0px 0px;
+}
+
+
 /*KOD FÖR "OM OSS" SIDAN*/
 /*Generell kod för "Om Oss" sidan*/
 #about {
