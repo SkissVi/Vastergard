@@ -145,6 +145,29 @@ header {
     width: 150px;
     height: auto;
 }
+#horses li:hover {
+    color: #e9e2d5;
+    background-color: #424239;
+    box-shadow: 0px 0px 10px #424239;
+    width: 170px;
+    height: auto;
+    padding: 10px;
+    border-radius: 20px;
+}
+#horses li a:hover {
+    color: #e9e2d5;
+    text-decoration: none;
+}
+#horses li:focus {
+    color: #e9e2d5;
+    text-decoration: none;
+    border-radius: 20px;
+}
+#horses li a:focus {
+    color: #60422E;
+    text-decoration: none;
+    font-weight: bold;
+}
 #horses li img {
     width: auto;
     height: 210px;
