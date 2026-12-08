@@ -5,16 +5,75 @@ body {
 
 header {
     background-color: #424B39;
-    /*Logo.*/
-    h1 {
+
+    div {
+        img {
+            margin: 25px;
+        }
         font-family: 'Cormorant Garamond';
         color: #E9E2D5;
+        font-size: 50px;
+        font-style: italic;
+        font-weight: lighter;
+        display: flex;
+        justify-content: space-between;
+
+        a {
+            color: #424B39;
+            font-size: 35px;
+            background-color: #E9E2D5;
+            padding: 20px;
+            width: 200px;
+            height: 40px;
+            text-decoration: none;
+            text-align: center;
+            border-color: #60422E;
+            border-style: solid;
+            margin-top: 100px;
+            margin-right: 10px;
+        }
     }
-    /*Om Oss.*/
     nav {
         background-color: #E9E2D5;
-        display: flexbox;
-        border-color: #60422E; 
+        font-size: 25px;
+        display: flex;
+        margin: 0px;
+        gap: 20px;
+        padding: 20px;
+        a:link {
+            color: #E9E2D5;
+            background-color: #60422E;
+            padding: 8px;
+            width: 250px;
+            height: 40px;
+            text-decoration: none;
+            text-align: center;
+            border-color: #60422E;
+            border-style: solid;
+            border-radius: 50px;
+        }
+        a:visited {
+            color: #E9E2D5;
+            background-color: #60422E;
+            padding: 8px;
+            width: 250px;
+            height: 40px;
+            text-decoration: none;
+            text-align: center;
+            border-color: #60422E;
+            border-style: solid;
+            border-radius: 50px;
+    }
+        a:hover {
+            color: #E9E2D5;
+            background-color: #60422E;
+            padding: 8px;
+            width: 250px;
+            height: 40px;
+            text-decoration: none;
+            text-align: center;
+            border-radius: 50px;
+        }
     }
 }
 
@@ -41,7 +100,7 @@ header {
     max-width: 100ch;
     color: #e9e2d5;
     background-color: #60422E;
-    padding: 15px;
+    padding: 10px;
     border-radius: 20px 20px 0px 0px;
 }
 #about p:last-child {
