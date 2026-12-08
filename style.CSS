@@ -132,7 +132,8 @@ header {
     padding: 0;
 }
 #horses li {
-    display: inline-block;
+    display: flex;
+    justify-content: center;
     padding: 10px;
     width: 140px;
     height: auto;
