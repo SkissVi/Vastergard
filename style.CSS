@@ -26,9 +26,33 @@ header {
     #contact {
         background-color: rgb(0, 255, 98)
     }
-    #about {
-        background-color: rgb(255, 166, 0);
-    }
+#about h2 {color:#424b39;
+    font-size: 40px;
+    font-family: 'Cormorant Garamond';
+}
+#about section {
+    margin: 20px 0px 20px 20px;
+    padding: 20px;
+    border: 2px solid #ff0000;
+    width: 850px;
+}
+#about p {
+    font-size: 16px;
+    line-height: normal;
+    max-width: 100ch;
+    color: #e9e2d5;
+    background-color: #60422E;
+    padding: 10px;
+    border-radius: 20px 20px 0px 0px;
+}
+#about p:last-child {
+    border-radius: 0px 0px 20px 20px;
+}
+#about .about-image {
+    width: 270px;
+    height: auto;
+    border-radius: 10px;
+}
     #horses {
         background-color: rgb(39, 0, 179);
     }
