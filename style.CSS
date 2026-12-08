@@ -142,19 +142,19 @@ header {
     display: flex;
     flex-direction: row;
 }
-/*Kod som utformar sekundära rubriker på "Om Oss" sidan*/
+/*Kod som stilsätter sekundära rubriker på "Om Oss" sidan*/
 #about h2 {
     color:#424b39;
     font-size: 40px;
     font-family: 'Cormorant Garamond';  
 }
-/*Kod som utformar <section> element på "Om Oss" sidan*/
+/*Kod som stillsätter <section> element på "Om Oss" sidan*/
 #about section {
     margin: 20px 0px 20px 20px;
     padding: 20px;
     width: 850px;
 }
-/*Kod som utformar <p> element på "Om Oss" sidan*/
+/*Kod som stillsätter <p> element på "Om Oss" sidan*/
 #about p {
     font-size: 16px;
     line-height: normal;
@@ -164,11 +164,11 @@ header {
     padding: 10px;
     border-radius: 20px 20px 0px 0px;
 }
-/*Kod som utformar det sista <p> elementet på "Om Oss" sidan*/
+/*Kod som stillsätter det sista <p> elementet på "Om Oss" sidan*/
 #about p:last-child {
     border-radius: 0px 0px 20px 20px;
 }
-/*Kod som utformar "Om Oss" sidans bild*/
+/*Kod som stillsätter "Om Oss" sidans bild*/
 #about .about-image {
     width: 257px;
     height: auto;
@@ -177,13 +177,13 @@ header {
     box-sizing: border-box;
 }
 /*KOD FÖR "VÅRA HÄSTAR" SIDAN*/
-/*Kod som utformar sekundära rubriker på "Våra Hästar" sidan*/
+/*Kod som stillsätter sekundära rubriker på "Våra Hästar" sidan*/
 #horses h2 {
     color:#424b39;
     font-size: 40px;
     font-family: 'Cormorant Garamond';
 }
-/*Kod som utformar oordnade listor på "Våra Hästar" sidan*/
+/*Kod som stillsätter oordnade listor på "Våra Hästar" sidan*/
 #horses ul {
     display: flex;
     justify-content: center;
@@ -192,7 +192,7 @@ header {
     padding: 0;
     width: 1220px;
 }
-/*Kod som utformar list objekt på "Våra Hästar" sidan*/
+/*Kod som stillsätter list objekt på "Våra Hästar" sidan*/
 #horses li {
     display: flex;
     justify-content: center;
@@ -200,7 +200,7 @@ header {
     width: 150px;
     height: auto;
 }
-
+/*Kod som stillsätter list objekt på "Våra Hästar" sidan när användare hovrar över dem*/
 #horses li:hover {
     color: #e9e2d5;
     background-color: #424239;
@@ -210,34 +210,37 @@ header {
     padding: 10px;
     border-radius: 20px;
 }
+/*Kod som stillsätter <a> element som är list objekt på "Våra Hästar" sidan när användare hovrar över dem*/
 #horses li a:hover {
     color: #e9e2d5;
     text-decoration: none;
 }
+/*Kod som stillsätter list objekt på "Våra Hästar" sidan när användare tabbar sig genom sidan*/
 #horses li:focus {
     color: #e9e2d5;
     text-decoration: none;
     border-radius: 20px;
 }
+/*Kod som stillsätter <a> element som är list objekt på "Våra Hästar" sidan när användare tabbar sig genom sidan*/
 #horses li a:focus {
     color: #60422E;
     text-decoration: none;
     font-weight: bold;
 }
-/*Kod som utformar bilder som är list objekt på "Våra Hästar" sidan*/
+/*Kod som stillsätter bilder som är list objekt på "Våra Hästar" sidan*/
 #horses li img {
     width: auto;
     height: 210px;
     border-radius: 10px;
 }
-/*Kod som utformar <a> element som är list objekt på "Våra Hästar" sidan*/
+/*Kod som stillsätter <a> element som är list objekt på "Våra Hästar" sidan*/
 #horses li a {
     text-decoration: none;
     color: #424b39;
     font-size: 20px;
     font-family: 'Cormorant Garamond';
 }
-/*Kod som utformar <section> element på "Våra Hästar" sidan*/
+/*Kod som stillsätter <section> element på "Våra Hästar" sidan*/
 #horses section {
     display:grid;
     grid-template-columns: 2fr 1fr;
@@ -251,7 +254,7 @@ header {
     height: 500px;
     box-sizing: border-box;
 }
-/*Kod som utformar rubriker åt <section> element på "Våra Hästar" sidan*/
+/*Kod som stillsätter rubriker åt <section> element på "Våra Hästar" sidan*/
 #horses section h3{
     grid-column: 1 / 3;
     grid-row: 1 / 2;
@@ -260,7 +263,7 @@ header {
     font-family: 'Cormorant Garamond';
     margin: 10px;
 }
-/*Kod som utformar <p> element i <section> element på "Våra Hästar" sidan*/
+/*Kod som stillsätter <p> element i <section> element på "Våra Hästar" sidan*/
 #horses section p {
     grid-column: 1 / 2;
     grid-row: 2 / 3;
@@ -270,7 +273,7 @@ header {
     max-width: 70ch;
     margin: 10px;
 }
-/*Kod som utformar bilder i <section> på "Våra Hästar" sidan*/
+/*Kod som stillsätter bilder i <section> på "Våra Hästar" sidan*/
 #horses section img {
     grid-column: 2 / 3;
     grid-row: 2 / 3;
