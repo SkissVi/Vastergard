@@ -323,8 +323,21 @@ header {
 #prices .section-topline {
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
-    gap: 24px;
+    align-items: center;
+    gap: 32px;
+}
+
+#prices .section-topline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+}
+#prices .booking-note p {
+    color: #424B39;
+    font-family: 'Lora', serif;
+    font-size: 1.2rem;
+    line-height: 1.5;
 }
 
 /*priskorten placerar i kolumnen*/
