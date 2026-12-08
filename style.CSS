@@ -483,12 +483,20 @@ header {
     text-align: center;
     border-radius: 6px;
 }
-
-
+/*Kod som stillsätter sidans footer*/
 footer {
-    background-color: #424B39;
-    div {
-        height: 200px;
-    }
-    /*Kontakt.*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #424b39;
+}
+/*Kod som stillsätter <a> element i sidans footer*/
+footer a {
+    color: #424b39;
+    background-color: #e9e2d5;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-right: 20px;
 }
