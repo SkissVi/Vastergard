@@ -137,8 +137,8 @@ header {
     height: auto;
 }
 #horses li img {
-    width: 100%;
-    height: 210px;
+    width: auto;
+    height: 200px;
     border-radius: 10px;
 }
 #horses li a {
