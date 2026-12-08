@@ -89,7 +89,34 @@ header {
 
 
     #index {
-        background-color: rgb(188, 155, 192);
+        h2 {
+            margin-top: 30px;
+            font-family: 'Cormorant Garamond';
+            margin-left: 100px;
+            font-size: 35px;
+            color: #424B39;
+            font-style: italic;
+        }
+        a {
+            margin-left: 150px;
+            margin-top: 20px;
+            font-size: 28px;
+            color: #424B39;
+        }
+        figure {
+            display: flex;
+            justify-content: center;
+            justify-content: space-between;
+            margin-top: 40px;
+            margin-left: 200px;
+            margin-right: 200px;
+            margin-bottom: 30px;
+            border-style: solid;
+            border-width: 20px;
+            border-color:  #60422E;
+            background-color:  #60422E;
+            border-radius: 20px;
+        }
     }
     #contact {
         h2 {
