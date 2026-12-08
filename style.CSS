@@ -483,7 +483,7 @@ header {
 
 /*Översta raden med veckodagar*/
 #prices thead th {
-    background-color: #60422E;
+    background-color: #99694b;
     color: #E9E2D5;
     font-weight: 500;
 }
@@ -495,7 +495,7 @@ header {
 }
 
 #prices tbody th {
-    background-color: #60422E;
+    background-color: #99694b;
     color: #E9E2D5;
     text-align: left;
     font-weight: 500;
