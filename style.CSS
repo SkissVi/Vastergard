@@ -19,6 +19,7 @@ header {
         img {
             margin: 25px;
         }
+        .title {
         font-family: 'Cormorant Garamond';
         color: #E9E2D5;
         font-size: 50px;
@@ -26,7 +27,7 @@ header {
         font-weight: lighter;
         display: flex;
         justify-content: space-between;
-
+        }
         a {
             color: #424B39;
             font-size: 35px;
