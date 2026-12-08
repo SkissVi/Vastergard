@@ -135,12 +135,12 @@ header {
     display: flex;
     justify-content: center;
     padding: 10px;
-    width: 140px;
+    width: 150px;
     height: auto;
 }
 #horses li img {
     width: auto;
-    height: 200px;
+    height: 210px;
     border-radius: 10px;
 }
 #horses li a {
