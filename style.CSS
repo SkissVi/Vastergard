@@ -97,9 +97,10 @@ header {
     display: flex;
     flex-direction: row;
 }
-#about h2 {color:#424b39;
+#about h2 {
+    color:#424b39;
     font-size: 40px;
-    font-family: 'Cormorant Garamond';
+    font-family: 'Cormorant Garamond';  
 }
 #about section {
     margin: 20px 0px 20px 20px;
@@ -119,9 +120,10 @@ header {
     border-radius: 0px 0px 20px 20px;
 }
 #about .about-image {
-    width: 255px;
+    width: 257px;
     height: auto;
-    border-radius: 10px;
+    border-radius: 20px;
+    margin-bottom: 40px;
 }
 #horses h2 {
     color:#424b39;
