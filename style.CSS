@@ -94,6 +94,7 @@ header {
         background-color: rgb(0, 255, 98)
     }
 #about {
+    box-size: border-box;
     display: flex;
     flex-direction: row;
 }
@@ -125,6 +126,8 @@ header {
     border-radius: 20px;
     margin-bottom: 40px;
 }
+#horses {
+    box-size: border-box;
 #horses h2 {
     color:#424b39;
     font-size: 40px;
