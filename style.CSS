@@ -12,35 +12,39 @@ body {
     background-color: #e9e2d5;
 }
 
+
 header {
     background-color: #424B39;
 
     div {
-        img {
-            margin: 25px;
-        }
-        .title {
-        font-family: 'Cormorant Garamond';
-        color: #E9E2D5;
-        font-size: 50px;
-        font-style: italic;
-        font-weight: lighter;
         display: flex;
         justify-content: space-between;
+        align-items: center;
+        img {
+            margin: 25px;
         }
         a {
             color: #424B39;
             font-size: 35px;
             background-color: #E9E2D5;
             padding: 20px;
-            width: 200px;
-            height: 40px;
+            width: 180px;
+            height: 35px;
             text-decoration: none;
             text-align: center;
             border-color: #60422E;
             border-style: solid;
             margin-top: 100px;
             margin-right: 10px;
+        }
+        .title {
+        font-family: 'Cormorant Garamond';
+        color: #E9E2D5;
+        background-color: #424B39;
+        border: none;
+        font-size: 50px;
+        font-style: italic;
+        font-weight: lighter;
         }
     }
     nav {
@@ -89,6 +93,7 @@ header {
 
 
 
+
     #index {
         h2 {
             margin-top: 30px;
@@ -131,7 +136,7 @@ header {
         }
         p {
             margin-left: 150px;
-            margin-bottom: 38px;
+            margin-bottom: 87px;
             margin-top: 10px;
             font-size: 28px;
             color: #424B39;
