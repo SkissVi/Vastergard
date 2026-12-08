@@ -96,6 +96,7 @@ header {
 #about {
     display: flex;
     flex-direction: row;
+}
 #about h2 {color:#424b39;
     font-size: 40px;
     font-family: 'Cormorant Garamond';
