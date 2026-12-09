@@ -149,11 +149,15 @@ header {
     flex-direction: column;
 }
 
+/*Kod för rubriken*/
+
 #info h2 {
     color: #424b39;
     font-size: 40px;
     font-family: 'Cormorant Garamond', serif;
 }
+
+/*Kod för textrutan*/
 
 #info .text {
     font-size: 16px;
