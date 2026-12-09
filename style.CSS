@@ -209,6 +209,7 @@ header {
 /*KOD FÖR "VÅRA HÄSTAR" SIDAN*/
 /*Kod som stillsätter sekundära rubriker på "Våra Hästar" sidan*/
 #horses h2 {
+    margin-left: 20px;
     color:#424b39;
     font-size: 40px;
     font-family: 'Cormorant Garamond';
@@ -259,6 +260,8 @@ header {
 }
 /*Kod som stillsätter bilder som är list objekt på "Våra Hästar" sidan*/
 #horses li img {
+    display: flex;
+    justify-content: center;
     width: auto;
     height: 210px;
     border-radius: 10px;
