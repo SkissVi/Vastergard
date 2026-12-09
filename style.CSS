@@ -35,7 +35,10 @@ header {
             border-color: #60422E;
             border-style: solid;
             margin-top: 100px;
-            margin-right: 10px;
+            margin-right: 20px;
+            margin-bottom: 20px;
+            border-radius: 16px;
+        }
         }
         .title {
         font-family: 'Cormorant Garamond';
@@ -558,7 +561,8 @@ footer a {
             text-align: center;
             border-color: #60422E;
             border-style: solid;
-            border-radius: 16px;
             margin-top: 10px;
-            margin-right: 10px;
+            margin-bottom: 20px;
+            margin-right: 20px;
+            border-radius: 16px;
 }
