@@ -155,6 +155,7 @@ header {
     color: #424b39;
     font-size: 40px;
     font-family: 'Cormorant Garamond', serif;
+    margin-bottom: 24px;
 }
 
 /*Kod för textrutan*/
@@ -167,7 +168,7 @@ header {
     background-color: #60422E;
     padding: 10px;
     border-radius: 20px;
-    margin-bottom: 120px;
+    margin-bottom: 160px;
 }
 
 
